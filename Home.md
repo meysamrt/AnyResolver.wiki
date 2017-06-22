@@ -9,7 +9,7 @@
 ## Gets a PersianDate object that is set to the today date and time.
 `var pdate=PersianDate.today;`
 
-Gets a ## PersianDate object that is set to the yesterday date and time.
+## Gets a PersianDate object that is set to the yesterday date and time.
 `var pdate=PersianDate.yesterday;`
 
 

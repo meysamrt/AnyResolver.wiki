@@ -1,4 +1,6 @@
 ## Constructors
+### PersianDate(year, month, day, hour, minute, second, millisecond)
+Initializes a new instance of the PersianDate object to the specified year, month, day, hour, minute, second, and millisecond.
 
 ## Properties
 
@@ -69,7 +71,14 @@ Gets the number of ticks from 1/1/1 to date and time of this instance.
 Get or set year between 1 and 9377.
 
 ## Static Properties
+### now
+Gets a PersianDate object that is set to the current date and time on this computer.
 
+### today
+Gets a PersianDate object that is set to the current date.
+
+### yesterday
+Gets a PersianDate object that is set to the yesterday date.
 
 ## Methods
 ### addDays(n)
@@ -97,6 +106,43 @@ Adds the specified number of years to the value of this instance.
 Set all properties of date.
 
 ### toDate()
-Convert Persian date to Gregorian date
+Convert the current Persian date to the Gregorian date
+
+### toLongDateString(format)
+Converts the value of the current PersianDate object to its equivalent long date string representation with "dddd dd MMMM yyyy" format.
+
+### toLongTimeString(format)
+Converts the value of the current PersianDate object to its equivalent long time string representation with "HH:mm:ss" format.
+
+### toShortDateString(format)
+Converts the value of the current PersianDate object to its equivalent short date string representation with "yyyy/MM/dd" format.
+
+### toShortTimeString(format)
+Converts the value of the current PersianDate object to its equivalent short time string representation with "HH:mm" format.
+
+### toString(format)
+Converts the value of the current PersianDate object to its equivalent string representation.
+
 
 ## Static Methods
+### fromDate(date)
+Convert the specified Gregorian date to the Persian date
+
+### getDaysInMonth(year, month)
+Returns the number of days in the specified year and month.
+
+### getMonthName(month)
+Returns the month name from the specified month number.
+
+### getShortMonthName(month)
+Returns the short version of the month name from the specified month number.
+
+### isLeap(year)
+Returns an indication whether the specified year is a leap year.
+
+## Constants
+### MAX_VALUE
+Represents the largest possible value of PersianDate.
+
+### MIN_VALUE
+Represents the smallest possible value of PersianDate.

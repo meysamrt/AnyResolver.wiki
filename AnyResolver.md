@@ -1,4 +1,3 @@
-# AnyResolver
 AnyResolver contains every common library that used for web and desktop applications
  
 ## PersianDate

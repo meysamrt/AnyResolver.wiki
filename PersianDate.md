@@ -1,6 +1,37 @@
+## Use
+```<!DOCTYPE html>
+<html>
+<head>
+    <script src="Scripts/jquery-3.1.1.js"></script>
+    <script src="Scripts/anyresolver/anyresolver.date.js"></script>
+    <script src="Scripts/anyresolver/anyresolver.persiandate.js"></script>
+</head>
+<body>
+<script>
+    
+    var date = PersianDate.now;
+    $("<div dir='rtl'/>").text(date.toString("dddd dd MMMM yyyy ساعت HH:mm:ss.fff")).appendTo("body");
+
+    date = new PersianDate("1396/4/3 22:15:25.453");
+    $("<div dir='rtl'/>").text(date.toString("dddd dd MMMM yyyy ساعت HH:mm:ss.fff")).appendTo("body");
+
+</script>
+</body>
+</html>
+```
+
 ## Constructors
 ### PersianDate(year, month, day, hour, minute, second, millisecond)
 Initializes a new instance of the PersianDate object to the specified year, month, day, hour, minute, second, and millisecond.
+
+### PersianDate(ticks)
+Initializes a new instance of the PersianDate object to a specified number of ticks.
+
+### PersianDate(dateString)
+Initializes a new instance of the PersianDate object to a specified string representation of a date and time.
+
+### PersianDate(gregorianDate)
+Initializes a new instance of the PersianDate object to a specified Gregorian date.
 
 ## Properties
 
@@ -139,6 +170,9 @@ Returns the short version of the month name from the specified month number.
 
 ### isLeap(year)
 Returns an indication whether the specified year is a leap year.
+
+### parse(dateString)
+Converts the string representation of a date and time to its PersianDate equivalent.
 
 ## Constants
 ### MAX_VALUE

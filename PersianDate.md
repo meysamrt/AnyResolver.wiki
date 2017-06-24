@@ -159,6 +159,9 @@ Converts the value of the current PersianDate object to its equivalent string re
 ### fromDate(date)
 Convert the specified Gregorian date to the Persian date
 
+### fromTicks(ticks)
+Convert the specified number of ticks to the Persian date
+
 ### getDaysInMonth(year, month)
 Returns the number of days in the specified year and month.
 
